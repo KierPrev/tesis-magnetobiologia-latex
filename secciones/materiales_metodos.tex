@@ -41,29 +41,29 @@ Los pesajes de las semillas se realizaron con una balanza analítica Shimadzu TX
 
 La temperatura de germinación se mantuvo con un sistema de control PID (proporcional-integral-derivativo). Es un mecanismo de realimentación: mide continuamente la temperatura, la compara con el valor deseado y ajusta la acción sobre la temperatura según tres términos. El proporcional responde al error presente, el integral corrige el error acumulado en el tiempo, y el derivativo anticipa la tendencia del error. Combinados, llevan la temperatura al valor fijado y la sostienen ahí con poca oscilación. El sistema empleado fue construido en el Laboratorio de Magnetobiología (MBLab) por otros integrantes del grupo, y no forma parte del desarrollo original de esta tesis.
 
-La germinación transcurrió dentro de un armario aislado con estantes abiertos y circulación forzada de aire. Cada piso experimental (A, B o C) correspondía a un recipiente plástico con tapa; en su interior se disponían nueve bandejas individuales en una matriz de \(3 \times 3\), identificadas mediante el código del experimento, el piso y la posición. Una sonda ubicada dentro del armario proporcionaba la medida de realimentación al controlador, cuya unidad externa reunía la alimentación, la entrada del sensor y la salida al elemento calefactor. La Figura~\ref{fig:sistema_germinacion} documenta el montaje.
+La germinación transcurrió dentro de un armario aislado con estantes abiertos y circulación forzada de aire. Cada piso experimental (A, B o C) correspondía a un recipiente plástico con tapa; en su interior se disponían nueve bandejas individuales en una matriz de \(3 \times 3\), identificadas mediante el código del experimento, el piso y la posición. Una sonda ubicada dentro del recipiente de plástico proporcionaba la medida de realimentación al controlador, cuya unidad externa reunía la alimentación, la entrada del sensor y la salida al elemento calefactor. La Figura~\ref{fig:sistema_germinacion} documenta el montaje.
 
 \begin{figure}[H]
     \centering
     \begin{subfigure}[t]{0.82\linewidth}
         \centering
         \includegraphics[height=9.2cm,width=\linewidth,keepaspectratio]{secciones/images/camara_germinacion.jpg}
-        \caption{Interior del armario aislado, con los recipientes sobre estantes permeables al flujo de aire, la sonda y los ventiladores de circulación en la parte inferior.}
+        \caption{Interior del armario aislado, con los recipientes sobre estantes permeables al flujo de aire, la sonda y los caloventores de circulación en la parte inferior.}
     \end{subfigure}
 
     \vspace{0.7em}
     \begin{subfigure}[t]{0.38\linewidth}
         \centering
-        \includegraphics[height=5.5cm,width=\linewidth,keepaspectratio]{secciones/images/recipiente_bandejas.jpg}
+        \raisebox{-\height}{\includegraphics[angle=-90,width=\linewidth]{secciones/images/recipiente_bandejas.jpg}}
         \caption{Recipiente correspondiente a un piso, con sus nueve bandejas identificadas y dispuestas en una matriz de \(3 \times 3\).}
     \end{subfigure}
     \hfill
     \begin{subfigure}[t]{0.56\linewidth}
         \centering
-        \includegraphics[height=5.5cm,width=\linewidth,keepaspectratio]{secciones/images/controlador_pid.jpg}
+        \raisebox{-\height}{\includegraphics[height=5.5cm,width=\linewidth,keepaspectratio]{secciones/images/controlador_pid.jpg}}
         \caption{Unidad externa del control PID, con las conexiones de alimentación, sensor y salida al calefactor.}
     \end{subfigure}
-    \caption[Sistema de germinación con temperatura controlada]{\textbf{Sistema de germinación con temperatura controlada.} Cámara aislada, organización de las unidades experimentales dentro de cada recipiente y unidad de control PID utilizada durante las 72~h de germinación.}
+    \caption[Sistema de germinación con temperatura controlada]{\textbf{Sistema de germinación con temperatura controlada.} Cámara aislada, organización de las unidades experimentales dentro del recipiente y unidad de control PID utilizada durante las 72~h de germinación.}
     \label{fig:sistema_germinacion}
 \end{figure}
 
@@ -189,7 +189,7 @@ En el imán de cerámica, polo norte (Figura~\ref{fig:ceramica_n_perfil}), la in
 \begin{figure}[tbp]
     \centering
     \includegraphics[width=0.85\linewidth]{datos/software_data/extra/plots/ceramica_n_bz_fit.pdf}
-    \caption[Perfil de campo del imán de cerámica, polo norte]{\textbf{Perfil de campo del imán de cerámica, polo norte.} Campo magnético en función de la distancia a la cara del imán. Los puntos corresponden a las mediciones experimentales de \(B_z\) y las líneas continuas a la predicción del modelo con \(B_r\) ajustado únicamente sobre el centro.}
+    \caption[Perfil de campo del imán de cerámica, polo norte]{\textbf{Perfil de campo del imán de cerámica, polo norte.} Campo magnético en función de la distancia a la cara del imán. Los puntos corresponden a las mediciones experimentales de \(B_z\) y las líneas continuas a la predicción del modelo con \(B_r\) ajustado únicamente sobre el centro. Las cuatro curvas simuladas de las esquinas coinciden exactamente entre sí, por la simetría del modelo.}
     \label{fig:ceramica_n_perfil}
 \end{figure}
 
@@ -198,7 +198,7 @@ El imán de cerámica, polo sur (Figura~\ref{fig:ceramica_s_perfil}), se comport
 \begin{figure}[tbp]
     \centering
     \includegraphics[width=0.85\linewidth]{datos/software_data/extra/plots/ceramica_s_bz_fit.pdf}
-    \caption[Perfil de campo del imán de cerámica, polo sur]{\textbf{Perfil de campo del imán de cerámica, polo sur.} Campo magnético en función de la distancia a la cara del imán. Puntos: mediciones experimentales de \(B_z\); líneas continuas: predicción del modelo.}
+    \caption[Perfil de campo del imán de cerámica, polo sur]{\textbf{Perfil de campo del imán de cerámica, polo sur.} Campo magnético en función de la distancia a la cara del imán. Puntos: mediciones experimentales de \(B_z\); líneas continuas: predicción del modelo. Las cuatro curvas simuladas de las esquinas coinciden exactamente entre sí, por la simetría del modelo.}
     \label{fig:ceramica_s_perfil}
 \end{figure}
 
@@ -218,7 +218,7 @@ El modelo validó satisfactoriamente en ambos polos del imán de cerámica y dis
 \begin{figure}[tbp]
     \centering
     \includegraphics[width=\linewidth]{datos/software_data/extra/plots/field_maps_ceramica_neodimio_n.pdf}
-    \caption[Mapas de campo de los imanes en el plano \(xz\)]{\textbf{Mapas de campo de los imanes, polo norte.} Corte \(xz\) (\(y=0\)) de \(B_z\) con líneas de campo superpuestas, para (a) el imán de cerámica y (b) el de neodimio. El contorno negro indica \(B_z = 0\), el rectángulo verde el contorno del imán y los marcadores, los puntos de medición. En el imán de cerámica, los puntos de las esquinas quedan dentro de la proyección de la cara, en la región de campo normal positivo. En el imán de neodimio, en cambio, las esquinas (\(r \approx 42{,}4\)~mm) caen fuera del borde de la cara (\(x = 25{,}4\)~mm) y cerca del contorno \(B_z = 0\), donde la componente normal es pequeña y su gradiente muy pronunciado.}
+    \caption[Mapas de campo de los imanes en el plano \(xz\)]{\textbf{Mapas de campo de los imanes, polo norte.} Corte \(xz\) (\(y=0\)) de \(B_z\) con líneas de campo superpuestas, para (a) el imán de cerámica y (b) el de neodimio. Las líneas negras oblicuas indican \(B_z = 0\). El rectángulo verde el contorno del imán y los marcadores, los puntos de medición. En el imán de cerámica, los puntos de las esquinas quedan dentro de la proyección de la cara, en la región de campo normal positivo. En el imán de neodimio, en cambio, las esquinas (\(r \approx 42{,}4\)~mm) caen fuera del borde de la cara (\(x = 25{,}4\)~mm) y cerca del contorno \(B_z = 0\), donde la componente normal es pequeña y su gradiente muy pronunciado.}
     \label{fig:mapas_campo}
 \end{figure}
 
@@ -382,7 +382,7 @@ El procedimiento seguido en cada experimento fue el siguiente:
     \item \textbf{Pesaje en seco.} Se tara la balanza con el cajón vacío y a continuación se incorporan las semillas: la lectura resultante corresponde a la masa seca del lote, sin intervención del recipiente.
     \item \textbf{Exposición.} Los cajones se apilan en la torre sobre el imán, con las semillas apoyadas directamente sobre el piso del cajón, sin papel, y permanecen allí durante \textbf{1~h}. Las unidades experimentales de control permanecen ese mismo lapso alejadas del montaje.
     \item \textbf{Hidratación.} Concluida la exposición, las semillas se disponen sobre una hoja de papel absorbente y se cubren con una segunda hoja, de modo que quedan contenidas entre ambas. Las hojas se cortan con idénticas dimensiones para todas las unidades experimentales, a fin de que su capacidad de retención de agua sea igual entre unidades experimentales. A continuación se suministra a cada unidad experimental el volumen de agua correspondiente a su régimen hídrico: 5~mL en los experimentos de saturación y 3~mL en los de estrés hídrico (Sección~\ref{subsec:regimen_hidrico}).
-    \item \textbf{Germinación.} Las unidades experimentales se distribuyen aleatoriamente en el sistema de germinación y permanecen allí durante \(72 \pm 1\)~h a una temperatura de 25~\textdegree C.
+    \item \textbf{Germinación.} Las unidades experimentales se distribuyen aleatoriamente en el sistema de germinación y permanecen allí durante \(72 \pm 1\)~h a una temperatura de \(25 \pm 0{,}3\)~\textdegree C.
     \item \textbf{Pesaje húmedo.} Transcurridas las 72~h se tara la balanza con la caja acrílica ---semillas y papel húmedo--- y se retiran las semillas. La lectura resultante, de signo negativo, corresponde en valor absoluto a la masa húmeda del lote.
 \end{enumerate}
 
@@ -638,7 +638,7 @@ La homogeneización del procedimiento de captura ---junto con el registro sistem
 
 A continuación se describen los criterios del análisis final. Conviene aclarar de entrada cuándo se fijó cada cosa. Antes de comenzar los experimentos se definió qué variables se iban a medir y cómo, y se fijó el umbral de relevancia del 10\,\pct (Sección~\ref{par:umbral_relevancia}). El plan de análisis estadístico propiamente dicho, en cambio, se definió después de obtenidos los datos. Además, el estudio se amplió con tres experimentos de neodimio a 3~mL tras observar los resultados de los experimentos anteriores.
 
-La necesidad de explicitar las decisiones analíticas responde a un riesgo concreto en diseños con múltiples grupos: si la métrica de respuesta, el criterio de exclusión de valores atípicos o la estructura del contraste se eligen después de observar los datos, la tasa de error de tipo I deja de ser la nominal, ya que cada elección constituye una comparación implícita adicional. Dicho de otro modo: quien prueba varias alternativas y se queda con la que da significativa está haciendo varias pruebas aunque reporte una sola. Con un nivel de significación de 0,05, cada prueba tiene un 5\,\pct de probabilidad de dar un falso positivo; con cinco variantes independientes, la probabilidad de que al menos una lo dé asciende a \(1-0{,}95^5 \approx 23\,\pct\). La protección más completa contra esa inflación es fijar todos los criterios antes de mirar los datos. Como en este trabajo el plan de análisis se definió después, la protección proviene de otras decisiones: los mismos criterios se aplican a los tres grupos, se reportan todos los contrastes y no solo los significativos, los ocho contrastes por nivel se corrigen por multiplicidad, y las alternativas evaluadas ---como la métrica logarítmica o los análisis de sensibilidad--- se informan junto a la principal.
+La necesidad de explicitar las decisiones analíticas responde a un riesgo concreto en diseños con múltiples grupos: si la métrica de respuesta, el criterio de exclusión de valores atípicos o la estructura del contraste se eligen después de observar los datos, la tasa de error de tipo I\footnote{El error de tipo I consiste en rechazar la hipótesis nula cuando es verdadera, es decir, declarar un efecto que no existe (un falso positivo). El nivel de significación fija la probabilidad nominal de cometerlo.} deja de ser la nominal, ya que cada elección constituye una comparación implícita adicional. Dicho de otro modo: quien prueba varias alternativas y se queda con la que da significativa está haciendo varias pruebas aunque reporte una sola. Con un nivel de significación de 0,05, cada prueba tiene un 5\,\pct de probabilidad de dar un falso positivo; con cinco variantes independientes, la probabilidad de que al menos una lo dé asciende a \(1-0{,}95^5 \approx 23\,\pct\). La protección más completa contra esa inflación es fijar todos los criterios antes de mirar los datos. Como en este trabajo el plan de análisis se definió después, la protección proviene de otras decisiones: los mismos criterios se aplican a los tres grupos, se reportan todos los contrastes y no solo los significativos, los ocho contrastes por nivel se corrigen por multiplicidad, y las alternativas evaluadas ---como la métrica logarítmica o los análisis de sensibilidad--- se informan junto a la principal.
 
 \paragraph{Criterio de inclusión de experimentos.}
 
