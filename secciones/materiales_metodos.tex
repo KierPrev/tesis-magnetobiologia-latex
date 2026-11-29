@@ -35,7 +35,7 @@ Los pesajes de las semillas se realizaron con una balanza analítica Shimadzu TX
 \begin{figure}[tbp]
     \centering
     \includegraphics[width=0.4\linewidth]{secciones/images/balanza.jpg}
-    \caption[Balanza empleada en los pesajes]{\textbf{Balanza.} Balanza analítica Shimadzu TX323L (capacidad 320~g, resolución 0,001~g) con la que se registraron las masas seca y húmeda de cada muestra.}
+    \caption[Balanza empleada en los pesajes]{\textbf{Balanza.} Balanza analítica Shimadzu TX323L (capacidad 320~g, resolución 0,001~g) con la que se registraron las masas seca y húmeda de cada caja.}
     \label{fig:balanza}
 \end{figure}
 
@@ -213,16 +213,16 @@ El imán de neodimio, polo norte, presentó un campo considerablemente más inte
 
 \subsection{Interpretación de la discrepancia en las esquinas}
 
-El modelo validó satisfactoriamente en ambos polos del imán de cerámica y discrepó en las esquinas del neodimio. La Figura~\ref{fig:mapas_campo} muestra el origen geométrico: en el neodimio esos puntos quedan fuera de la cara y próximos a la región donde las líneas se curvan y \(B_z\) cambia de signo.
+El modelo validó satisfactoriamente en ambos polos del imán de cerámica y discrepó en las esquinas del imán de neodimio. La Figura~\ref{fig:mapas_campo} muestra el origen geométrico: en el imán de neodimio esos puntos quedan fuera de la cara y próximos a la región donde las líneas se curvan y \(B_z\) cambia de signo.
 
 \begin{figure}[tbp]
     \centering
     \includegraphics[width=\linewidth]{datos/software_data/extra/plots/field_maps_ceramica_neodimio_n.pdf}
-    \caption[Mapas de campo de los imanes en el plano \(xz\)]{\textbf{Mapas de campo de los imanes, polo norte.} Corte \(xz\) (\(y=0\)) de \(B_z\) con líneas de campo superpuestas, para (a) el imán de cerámica y (b) el de neodimio. El contorno negro indica \(B_z = 0\), el rectángulo verde el contorno del imán y los marcadores, los puntos de medición. En la cerámica, los puntos de las esquinas quedan dentro de la proyección de la cara, en la región de campo normal positivo. En el neodimio, en cambio, las esquinas (\(r \approx 42{,}4\)~mm) caen fuera del borde de la cara (\(x = 25{,}4\)~mm) y cerca del contorno \(B_z = 0\), donde la componente normal es pequeña y su gradiente muy pronunciado.}
+    \caption[Mapas de campo de los imanes en el plano \(xz\)]{\textbf{Mapas de campo de los imanes, polo norte.} Corte \(xz\) (\(y=0\)) de \(B_z\) con líneas de campo superpuestas, para (a) el imán de cerámica y (b) el de neodimio. El contorno negro indica \(B_z = 0\), el rectángulo verde el contorno del imán y los marcadores, los puntos de medición. En el imán de cerámica, los puntos de las esquinas quedan dentro de la proyección de la cara, en la región de campo normal positivo. En el imán de neodimio, en cambio, las esquinas (\(r \approx 42{,}4\)~mm) caen fuera del borde de la cara (\(x = 25{,}4\)~mm) y cerca del contorno \(B_z = 0\), donde la componente normal es pequeña y su gradiente muy pronunciado.}
     \label{fig:mapas_campo}
 \end{figure}
 
-En la cerámica, las esquinas permanecen dentro de la proyección de la cara, donde \(B_z\) es intenso y varía suavemente. En el neodimio quedan fuera del borde, cerca del cruce por cero de esa componente; allí un error milimétrico de posicionamiento produce un cambio relativo grande. Por eso el mal ajuste en esas esquinas se considera una limitación local de la validación y los valores calculados fuera del borde se interpretan como estimaciones, no como valores exactos.
+En el imán de cerámica, las esquinas permanecen dentro de la proyección de la cara, donde \(B_z\) es intenso y varía suavemente. En el imán de neodimio quedan fuera del borde, cerca del cruce por cero de esa componente; allí un error milimétrico de posicionamiento produce un cambio relativo grande. Por eso el mal ajuste en esas esquinas se considera una limitación local de la validación y los valores calculados fuera del borde se interpretan como estimaciones, no como valores exactos.
 
 \section{Montaje experimental}
 
@@ -278,7 +278,7 @@ El modelado de estas piezas se realizó principalmente en \textit{Tinkercad}, co
     \label{fig:cajon_semillas}
 \end{figure}
 
-A modo ilustrativo, la Figura~\ref{fig:cajon_cargado} muestra un cajón ya cargado, con tres de sus compartimentos ocupados por semillas de maíz. La coloración rojiza corresponde al tratamiento fungicida comercial con que vienen recubiertas las semillas. La compartimentación permite mantener separadas las muestras dentro de un mismo cajón, preservando su identidad durante la manipulación y el pesaje.
+A modo ilustrativo, la Figura~\ref{fig:cajon_cargado} muestra un cajón ya cargado, con tres de sus compartimentos ocupados por semillas de maíz. La coloración rojiza corresponde al tratamiento fungicida comercial con que vienen recubiertas las semillas. La compartimentación permite mantener separadas las unidades experimentales dentro de un mismo cajón, preservando su identidad durante la manipulación y el pesaje.
 
 \begin{figure}[tbp]
     \centering
@@ -291,9 +291,9 @@ A modo ilustrativo, la Figura~\ref{fig:cajon_cargado} muestra un cajón ya carga
 
 Además de la estructura principal de tratamiento, se diseñaron piezas auxiliares destinadas a facilitar distintas etapas del trabajo experimental. Entre ellas se incluyó una cubierta parcial para cajones y una cuchara medidora para la carga de semillas.
 
-\subsection{Dispositivos de medición de semillas}
+\subsection{Dispositivos de conteo de semillas}
 
-Con el fin de evitar el conteo manual repetido de 20 semillas por muestra, se diseñó una cuchara medidora orientada a cargar aproximadamente esa cantidad con la menor variabilidad posible. Dado que el volumen ocupado por las semillas depende de su tamaño y disposición, se optó por un diseño paramétrico utilizando \textit{build123d}, lo que permitió modificar de manera sistemática las dimensiones de la pieza.
+Con el fin de evitar el conteo manual repetido de 20 semillas por caja, se diseñó una cuchara medidora orientada a cargar aproximadamente esa cantidad con la menor variabilidad posible. Dado que el volumen ocupado por las semillas depende de su tamaño y disposición, se optó por un diseño paramétrico utilizando \textit{build123d}, lo que permitió modificar de manera sistemática las dimensiones de la pieza.
 
 A partir de un diseño inicial, se generaron variantes con cambios de tamaño del orden de \(\pm 5\%\), con el objetivo de evaluar cuál de ellas se ajustaba mejor a una carga cercana a 20 semillas de maíz por uso. Las distintas versiones fueron fabricadas mediante impresión 3D y comparadas experimentalmente, seleccionándose finalmente aquella que mostró el mejor ajuste al valor buscado y una menor variabilidad entre repeticiones. La caracterización de la cuchara seleccionada, realizada a partir de 108 mediciones, mostró una media de 17,44 semillas por carga, una mediana de 17,00 semillas y una desviación estándar de 2,08 semillas. Se agradece a Lucía Guerreiro por la obtención y provisión de estos datos.
 
@@ -319,26 +319,26 @@ La Figura~\ref{fig:cuchara3D} muestra, lado a lado, el diseño digital y la cuch
 \begin{figure}[tbp]
     \centering
     \includegraphics[width=\linewidth]{secciones/images/CaracterizacionCucharaPlots.png}
-    \caption[Caracterización de la cuchara medidora]{\textbf{Caracterización de la cuchara medidora.} Distribución de las mediciones de cantidad de semillas por carga (\(n = 108\)) y diagrama de caja correspondiente.}
+    \caption[Caracterización de la cuchara medidora]{\textbf{Caracterización de la cuchara medidora.} Distribución de los conteos de semillas por carga (\(n = 108\)) y diagrama de caja correspondiente.}
     \label{fig:caracterizacion_cuchara}
 \end{figure}
 
-\paragraph{Reemplazo por un medidor de celdas.}
+\paragraph{Reemplazo por un contador de celdas.}
 
 La caracterización dejó a la vista el problema de fondo de medir por volumen, y es doble.
 
 El primero es que la media quedó en 17,44 semillas y no en 20. Eso podría haberse corregido agrandando la pieza, pero no se hizo porque no resolvía el segundo problema, que es el de fondo: la dispersión entre cargas (\(\sigma = 2{,}08\) semillas) no se puede reducir por diseño, porque el volumen que ocupan las semillas depende del tamaño de cada grano y de cómo se acomodan entre sí, y eso cambia en cada carga.
 
-Esa dispersión importa porque lo que se mide es el peso de la muestra, y el peso depende de cuántas semillas hay. Una muestra con dos semillas de más pesa más desde el inicio, de manera que la variabilidad de la cuchara se traslada directamente como ruido a la variable de respuesta.
+Esa dispersión importa porque lo que se mide es el peso de la caja, y el peso depende de cuántas semillas hay. Una caja con dos semillas de más pesa más desde el inicio, de manera que la variabilidad de la cuchara se traslada directamente como ruido a la variable de respuesta.
 
-Para eliminar dicha fuente de variabilidad se diseñó un segundo dispositivo, que sustituyó a la cuchara en los experimentos posteriores. En lugar de medir por volumen, este medidor fija la cantidad por construcción geométrica: consiste en una placa con una matriz de \(4 \times 5\) celdas individuales, dimensionadas para alojar exactamente un grano cada una, de modo que una placa completa contiene invariablemente 20 semillas (Figura~\ref{fig:medidor2}). El llenado se realiza distribuyendo semillas sobre la placa hasta ocupar todas las celdas y descartando las sobrantes.
+Para eliminar dicha fuente de variabilidad se diseñó un segundo dispositivo, que sustituyó a la cuchara en los experimentos posteriores. En lugar de medir por volumen, este contador fija la cantidad por construcción geométrica: consiste en una placa con una matriz de \(4 \times 5\) celdas individuales, dimensionadas para alojar exactamente un grano cada una, de modo que una placa completa contiene invariablemente 20 semillas (Figura~\ref{fig:medidor2}). El llenado se realiza distribuyendo semillas sobre la placa hasta ocupar todas las celdas y descartando las sobrantes.
 
-El cambio traslada el problema de un dominio estadístico a uno geométrico: mientras que la cuchara requería caracterizar una distribución y asumir su dispersión, el medidor de celdas hace que el conteo sea verificable por inspección directa, con desviación nula respecto del valor nominal. El costo es un tiempo de carga algo mayor, considerado aceptable frente a la reducción de ruido en la variable medida.
+El cambio traslada el problema de un dominio estadístico a uno geométrico: mientras que la cuchara requería caracterizar una distribución y asumir su dispersión, el contador de celdas hace que el conteo sea verificable por inspección directa, con desviación nula respecto del valor nominal. El costo es un tiempo de carga algo mayor, considerado aceptable frente a la reducción de ruido en la variable medida.
 
 \begin{figure}[tbp]
     \centering
     \includegraphics[width=0.6\linewidth]{secciones/images/medidor2.jpg}
-    \caption[Medidor de 20 celdas]{\textbf{Medidor de 20 celdas.} Segundo dispositivo de medición, impreso en 3D. La matriz de \(4 \times 5\) celdas individuales aloja un grano por celda, fijando la cantidad en exactamente 20 semillas por carga.}
+    \caption[Contador de 20 celdas]{\textbf{Contador de 20 celdas.} Segundo dispositivo de conteo, impreso en 3D. La matriz de \(4 \times 5\) celdas individuales aloja un grano por celda, fijando la cantidad en exactamente 20 semillas por carga.}
     \label{fig:medidor2}
 \end{figure}
 
@@ -361,7 +361,7 @@ La Figura~\ref{fig:photobox} muestra el dispositivo. La tira LED recorre el per�
 
 Los experimentos se llevaron a cabo empleando el sistema de torre, semilleros y cajones diseñado para este trabajo. Las semillas fueron distribuidas en cajas identificadas de forma individual, de manera de conservar la trazabilidad de cada unidad experimental durante las distintas etapas del protocolo.
 
-La organización espacial de las muestras dentro del sistema experimental fue asistida mediante una asignación controlada de posiciones (Sección~\ref{subsec:asignador}), con el objetivo de ordenar la disposición de las semillas dentro del montaje y disminuir posibles sesgos asociados a la ubicación de las muestras.
+La organización espacial de las cajas dentro del sistema experimental fue asistida mediante una asignación controlada de posiciones (Sección~\ref{subsec:asignador}), con el objetivo de ordenar la disposición de las semillas dentro del montaje y disminuir posibles sesgos asociados a la ubicación de las cajas.
 
 \subsection{Configuración de la exposición}
 
@@ -369,7 +369,7 @@ El tratamiento magnético se aplica sobre la semilla seca e inactiva, con anteri
 
 El imán se ubica en la \textbf{base de la torre de exposición}, con la cara de mayor superficie orientada hacia arriba, enfrentando las semillas. Los cajones portasemillas se disponen \textbf{apilados uno sobre otro} por encima del imán, de manera que cada nivel de la pila queda a una distancia creciente de la cara y, en consecuencia, expuesto a una intensidad de campo decreciente. Esta disposición constituye el mecanismo por el cual un único montaje genera simultáneamente ocho condiciones de exposición: el nivel de apilamiento \textit{es} el nivel de tratamiento.
 
-La torre aloja \textbf{ocho niveles expuestos}. Cada cajón contiene tres muestras alojadas en tres de sus cuatro compartimentos, de modo que los ocho niveles aportan 24 unidades experimentales. Las tres muestras restantes, hasta completar las 27 cajas del experimento, constituyen el \textbf{control interno}. Se lo llama interno porque forma parte del mismo experimento: se arma el mismo día, con el mismo lote de semillas, y germina junto a las muestras expuestas, a diferencia de los experimentos de control negativo, en los que ninguna muestra recibe campo. Estas muestras no se colocan en la torre de exposición sino a distancia del montaje (al menos a 1,5~m de la torre de exposición), donde el campo del imán es despreciable.
+La torre aloja \textbf{ocho niveles expuestos}. Cada cajón contiene tres unidades experimentales alojadas en tres de sus cuatro compartimentos, de modo que los ocho niveles aportan 24 unidades experimentales. Las tres unidades experimentales restantes, hasta completar las 27 cajas del experimento, constituyen el \textbf{control interno}. Se lo llama interno porque forma parte del mismo experimento: se arma el mismo día, con el mismo lote de semillas, y germina junto a las unidades experimentales expuestas, a diferencia de los experimentos de control negativo, en los que ninguna unidad experimental recibe campo. Estas unidades experimentales no se colocan en la torre de exposición sino a distancia del montaje (al menos a 1,5~m de la torre de exposición), donde el campo del imán es despreciable.
 
 Corresponde distinguir esta torre de exposición del arreglo de germinación. Concluida la exposición, las 27 muestras se distribuyen en el sistema de germinación, compuesto por tres pisos (A, B, C) y nueve posiciones por piso, mediante una asignación aleatoria (Sección~\ref{subsec:asignador}). Esta aleatorización es la que impide que el efecto de posición documentado en los controles negativos (Sección~\ref{sec:res_ctrl_negativo}) se confunda con el efecto del tratamiento.
 
@@ -378,15 +378,15 @@ Corresponde distinguir esta torre de exposición del arreglo de germinación. Co
 El procedimiento seguido en cada experimento fue el siguiente:
 
 \begin{enumerate}
-    \item \textbf{Carga y armado.} Se carga el lote de semillas de maíz de cada muestra mediante uno de los dos dispositivos descritos anteriormente: la cuchara medidora, que mide por volumen, o el medidor de celdas, que fija exactamente 20 semillas por construcción geométrica. En las tres campañas en las que se registró la germinación se utilizó el medidor de celdas.
+    \item \textbf{Carga y armado.} Se carga el lote de semillas de maíz de cada unidad experimental mediante uno de los dos dispositivos descritos anteriormente: la cuchara medidora, que mide por volumen, o el contador de celdas, que fija exactamente 20 semillas por construcción geométrica. En los tres experimentos en las que se registró la germinación se utilizó el contador de celdas.
     \item \textbf{Pesaje en seco.} Se tara la balanza con el cajón vacío y a continuación se incorporan las semillas: la lectura resultante corresponde a la masa seca del lote, sin intervención del recipiente.
-    \item \textbf{Exposición.} Los cajones se apilan en la torre sobre el imán, con las semillas apoyadas directamente sobre el piso del cajón, sin papel, y permanecen allí durante \textbf{1~h}. Las muestras de control permanecen ese mismo lapso alejadas del montaje.
-    \item \textbf{Hidratación.} Concluida la exposición, las semillas se disponen sobre una hoja de papel absorbente y se cubren con una segunda hoja, de modo que quedan contenidas entre ambas. Las hojas se cortan con idénticas dimensiones para todas las muestras, a fin de que su capacidad de retención de agua sea igual entre unidades experimentales. A continuación se suministra a cada muestra el volumen de agua correspondiente a su régimen hídrico: 5~mL en los experimentos de saturación y 3~mL en los de estrés hídrico (Sección~\ref{subsec:regimen_hidrico}).
-    \item \textbf{Germinación.} Las muestras se distribuyen aleatoriamente en el sistema de germinación y permanecen allí durante \(72 \pm 1\)~h a una temperatura de 25~\textdegree C.
-    \item \textbf{Pesaje húmedo.} Transcurridas las 72~h se tara la balanza con el cajón completo ---semillas y papel húmedo--- y se retiran las semillas. La lectura resultante, de signo negativo, corresponde en valor absoluto a la masa húmeda del lote.
+    \item \textbf{Exposición.} Los cajones se apilan en la torre sobre el imán, con las semillas apoyadas directamente sobre el piso del cajón, sin papel, y permanecen allí durante \textbf{1~h}. Las unidades experimentales de control permanecen ese mismo lapso alejadas del montaje.
+    \item \textbf{Hidratación.} Concluida la exposición, las semillas se disponen sobre una hoja de papel absorbente y se cubren con una segunda hoja, de modo que quedan contenidas entre ambas. Las hojas se cortan con idénticas dimensiones para todas las unidades experimentales, a fin de que su capacidad de retención de agua sea igual entre unidades experimentales. A continuación se suministra a cada unidad experimental el volumen de agua correspondiente a su régimen hídrico: 5~mL en los experimentos de saturación y 3~mL en los de estrés hídrico (Sección~\ref{subsec:regimen_hidrico}).
+    \item \textbf{Germinación.} Las unidades experimentales se distribuyen aleatoriamente en el sistema de germinación y permanecen allí durante \(72 \pm 1\)~h a una temperatura de 25~\textdegree C.
+    \item \textbf{Pesaje húmedo.} Transcurridas las 72~h se tara la balanza con la caja acrílica ---semillas y papel húmedo--- y se retiran las semillas. La lectura resultante, de signo negativo, corresponde en valor absoluto a la masa húmeda del lote.
 \end{enumerate}
 
-El procedimiento de tara empleado en ambos pesajes tiene una consecuencia metodológica que conviene explicitar: en el pesaje en seco el papel todavía no está presente, y en el húmedo el cajón y el papel se descuentan en el mismo acto de medición, de modo que \textbf{el agua retenida por el papel absorbente no interviene en la variable de respuesta}. Lo que se registra es la masa del lote de semillas, no la del conjunto hidratado. La variable de respuesta se construye a partir de ambos pesajes según la Ecuación~\ref{eq:pct_change}.
+El procedimiento de tara empleado en ambos pesajes tiene una consecuencia metodológica que conviene explicitar: en el pesaje en seco el papel todavía no está presente, y en el húmedo la caja y el papel se descuentan en el mismo acto de medición, de modo que \textbf{el agua retenida por el papel absorbente no interviene en la variable de respuesta}. Lo que se registra es la masa del lote de semillas, no la del conjunto hidratado. La variable de respuesta se construye a partir de ambos pesajes según la Ecuación~\ref{eq:pct_change}.
 
 \subsection{Régimen hídrico}
 \label{subsec:regimen_hidrico}
@@ -398,7 +398,7 @@ El volumen de agua suministrado en la etapa de hidratación no fue el mismo en t
 \setlength{\tabcolsep}{3pt}
 \centering
 \begin{threeparttable}
-\caption[Régimen hídrico de cada grupo de experimentos]{\textbf{Régimen hídrico de cada grupo de experimentos.} Volumen de agua suministrado por muestra en la etapa de hidratación del protocolo.}
+\caption[Régimen hídrico de cada grupo de experimentos]{\textbf{Régimen hídrico de cada grupo de experimentos.} Volumen de agua suministrado por unidad experimental en la etapa de hidratación del protocolo.}
 \label{tab:regimen_hidrico}
 \begin{tabular}{@{}llcl@{}}
 \toprule
@@ -429,24 +429,24 @@ El trabajo contó con un plan experimental inicial. La incorporación de los tre
 
 \paragraph{La magnitud del efecto del agua.}
 
-El volumen de agua es, con diferencia, la variable más influyente del ensayo. Los experimentos de control positivo (Sección~\ref{subsec:ctrl_positivo}) cuantifican su efecto en \(+0{,}064\) de imbibición por cada mililitro suministrado, de modo que la diferencia entre 5 y 3~mL representa un desplazamiento de la línea de base muy superior a cualquier efecto atribuible al tratamiento magnético. Por esta razón, el análisis se realiza por separado para cada régimen, utilizando sus propios controles internos. No se interpreta la diferencia entre campañas como un efecto causal del agua, porque el volumen no se asignó dentro de una misma serie experimental y el régimen de 3~mL se incorporó después de observar los primeros resultados (Sección~\ref{sec:res_interaccion}).
+El volumen de agua es, con diferencia, la variable más influyente del ensayo. Los experimentos de control positivo (Sección~\ref{subsec:ctrl_positivo}) cuantifican su efecto en \(+0{,}064\) de imbibición por cada mililitro suministrado, de modo que la diferencia entre 5 y 3~mL representa un desplazamiento de la línea de base muy superior a cualquier efecto atribuible al tratamiento magnético. Por esta razón, el análisis se realiza por separado para cada régimen, utilizando sus propios controles internos. No se interpreta la diferencia entre experimentos como un efecto causal del agua, porque el volumen no se asignó dentro de una misma serie experimental y el régimen de 3~mL se incorporó después de observar los primeros resultados (Sección~\ref{sec:res_interaccion}).
 
-\paragraph{Variables incorporadas en las campañas de 3~mL.}
+\paragraph{Variables incorporadas en los experimentos de 3~mL.}
 
-Además del cambio de régimen hídrico, en las campañas de 3~mL se ampliaron las variables de respuesta registradas:
+Además del cambio de régimen hídrico, en los experimentos de 3~mL se ampliaron las variables de respuesta registradas:
 
 \begin{enumerate}
     \item se incorporó el \textbf{conteo de germinación}, ausente en los experimentos anteriores;
     \item se incorporó el registro fotográfico sistemático para la medición de radículas.
 \end{enumerate}
 
-Estas incorporaciones ampliaron lo que podía medirse, pero no alteran la validez de las comparaciones de cada campaña con su propio control. Sí impiden comparar germinación y radícula entre regímenes, porque esas variables no se registraron en las campañas de 5~mL.
+Estas incorporaciones ampliaron lo que podía medirse, pero no alteran la validez de las comparaciones de cada experimento con su propio control. Sí impiden comparar germinación y radícula entre regímenes, porque esas variables no se registraron en los experimentos de 5~mL.
 
 \paragraph{Número de semillas y dispositivo de carga.}
 
-La caracterización de la cuchara arrojó una media de 17{,}44 semillas y un desvío estándar de 2{,}08. Estos valores describen el ensayo del dispositivo y no sustituyen un registro del número efectivo de semillas de cada muestra experimental. Los pesos iniciales tampoco permiten reconstruir ese conteo con certeza, porque la masa individual de los granos es variable.
+La caracterización de la cuchara arrojó una media de 17{,}44 semillas y un desvío estándar de 2{,}08. Estos valores describen el ensayo del dispositivo y no sustituyen un registro del número efectivo de semillas de cada unidad experimental experimental. Los pesos iniciales tampoco permiten reconstruir ese conteo con certeza, porque la masa individual de los granos es variable.
 
-La normalización por el peso inicial (Ecuación~\ref{eq:pct_change}) expresa la ganancia de masa respecto de la masa seca de cada muestra, pero no permite reconstruir el número efectivo de semillas cuando este no se registró. En las tres campañas con datos de germinación, en cambio, el medidor fijó el denominador en veinte semillas por muestra.
+La normalización por el peso inicial (Ecuación~\ref{eq:pct_change}) expresa la ganancia de masa respecto de la masa seca de cada unidad experimental, pero no permite reconstruir el número efectivo de semillas cuando este no se registró. En los tres experimentos con datos de germinación, en cambio, el contador fijó el denominador en veinte semillas por muestra.
 
 \subsection{Campo magnético aplicado en cada nivel de tratamiento}
 \label{subsec:dosis}
@@ -473,7 +473,7 @@ La sonda mide \(B_z\), componente contra la cual se validó el modelo. Para desc
 
 Las Tablas~\ref{tab:dosis_ceramica} y~\ref{tab:dosis_neodimio} consignan, para cada nivel, el campo en el centro de la capa de semillas sobre el eje, el campo en el centro geométrico de un compartimento, el intervalo que abarca dicha capa en sentido vertical, el gradiente vertical en su centro y los intervalos de valores que se registran a lo largo de la extensión horizontal de los compartimentos, tanto para \(B_z\) como para \(|\vec{B}|\).
 
-El valor nominal de cada nivel es \(|\vec{B}|\) en el centro geométrico de un compartimento, donde efectivamente se alojan semillas. Por simetría, ese valor es común a los cuatro compartimentos y resulta poco sensible al espesor exacto de sus paredes. Las tablas conservan además el valor sobre el eje y los intervalos verticales y horizontales, para explicitar la variación dentro de cada muestra.
+El valor nominal de cada nivel es \(|\vec{B}|\) en el centro geométrico de un compartimento, donde efectivamente se alojan semillas. Por simetría, ese valor es común a los cuatro compartimentos y resulta poco sensible al espesor exacto de sus paredes. Las tablas conservan además el valor sobre el eje y los intervalos verticales y horizontales, para explicitar la variación dentro de cada compartimento.
 
 \begin{table}[tbp]
 \small
@@ -525,19 +525,19 @@ El valor nominal de cada nivel es \(|\vec{B}|\) en el centro geométrico de un c
     \end{tabular}
 \end{table}
 
-\paragraph{Homogeneidad del campo dentro de una misma muestra.}
+\paragraph{Homogeneidad del campo dentro de un mismo compartimento.}
 
-El campo no es uniforme dentro de cada unidad experimental, por lo que la dosis nominal resume una distribución. La diferencia entre \(B_z\) y \(|\vec{B}|\) es especialmente visible en el nivel~1 del neodimio: \(B_z\) cambia de signo, pero el módulo permanece entre 78 y 266~mT porque el campo se vuelve casi horizontal cerca del borde.
+El campo no es uniforme dentro de cada unidad experimental, por lo que la dosis nominal resume una distribución. La diferencia entre \(B_z\) y \(|\vec{B}|\) es especialmente visible en el nivel~1 del imán de neodimio: \(B_z\) cambia de signo, pero el módulo permanece entre 78 y 266~mT porque el campo se vuelve casi horizontal cerca del borde.
 
-En la cerámica, el cajón queda dentro de la cara del imán y \(|\vec{B}|\) varía entre 8\% y 24\% respecto del valor central, según el nivel. En el neodimio, cuyos compartimentos sobresalen de la cara, la variación alcanza 74\% en el nivel~1. Esta última estimación debe interpretarse con cautela porque el modelo coincidió peor con las mediciones fuera del borde.
+En el imán de cerámica, el cajón queda dentro de la cara del imán y \(|\vec{B}|\) varía entre 8\% y 24\% respecto del valor central, según el nivel. En el imán de neodimio, cuyos compartimentos sobresalen de la cara, la variación alcanza 74\% en el nivel~1. Esta última estimación debe interpretarse con cautela porque el modelo coincidió peor con las mediciones fuera del borde.
 
-En todo el análisis se adopta como dosis nominal \(|\vec{B}|\) en el centro del compartimento y se informa también su intervalo espacial. La cerámica proporciona así una exposición mejor determinada; en ambos imanes existe un compromiso entre intensidad y homogeneidad.
+En todo el análisis se adopta como dosis nominal \(|\vec{B}|\) en el centro del compartimento y se informa también su intervalo espacial. El imán de cerámica proporciona así una exposición mejor determinada; en ambos imanes existe un compromiso entre intensidad y homogeneidad.
 
 \paragraph{Distribución espacial del campo en el plano de las semillas.}
 
 Las Figuras~\ref{fig:heatmaps_ceramica} y~\ref{fig:heatmaps_neodimio} muestran la distribución de \(|\vec{B}|\) en el plano de las semillas. El color representa la intensidad en una escala común; las curvas blancas, el cociente respecto del valor sobre el eje; los contornos negro, discontinuo y verde delimitan el cajón, sus compartimentos y la cara del imán, respectivamente.
 
-Los mapas confirman que los cuatro compartimentos son equivalentes por simetría. La cerámica presenta su mayor uniformidad en el nivel~2, mientras que en el neodimio la homogeneidad mejora con la distancia pero permanece por debajo de la cerámica. En general, los campos más intensos son también los menos uniformes.
+Los mapas confirman que los cuatro compartimentos son equivalentes por simetría. El imán de cerámica presenta su mayor uniformidad en el nivel~2, mientras que en el imán de neodimio la homogeneidad mejora con la distancia pero permanece por debajo del imán de cerámica. En general, los campos más intensos son también los menos uniformes.
 
 \begin{figure}[p]
     \centering
@@ -557,18 +557,18 @@ Los mapas confirman que los cuatro compartimentos son equivalentes por simetría
 
 \begin{alcancelimitacion}
 \tituloalcance
-Los controles negativos comprueban el funcionamiento del armario de germinación, pero no el de la torre de exposición. En la torre, las muestras más cercanas al imán también ocupan una altura diferente. Por eso, una diferencia de temperatura entre la base y la parte superior durante la hora de exposición podría confundirse con un efecto del campo. Para descartar esa posibilidad habría que repetir el procedimiento con la torre armada pero sin imán.
+Los controles negativos comprueban el funcionamiento del armario de germinación, pero no el de la torre de exposición. En la torre, las unidades experimentales más cercanas al imán también ocupan una altura diferente. Por eso, una diferencia de temperatura entre la base y la parte superior durante la hora de exposición podría confundirse con un efecto del campo. Para descartar esa posibilidad habría que repetir el procedimiento con la torre armada pero sin imán.
 \end{alcancelimitacion}
 
 \section{Registro de datos}
 
 Con el fin de asegurar un registro sistemático de la información experimental, se generó para cada ensayo una estructura de directorios y archivos en la que se almacenaron tanto los datos descriptivos del experimento como los resultados obtenidos durante las distintas etapas del trabajo.
 
-En particular, se registró la identificación de cada muestra, su posición dentro del montaje experimental, la asignación correspondiente dentro del esquema de tratamiento y metadatos asociados al experimento, tales como el imán utilizado, el polo enfrentado a las semillas y el volumen de agua del régimen hídrico. Asimismo, se incorporó la posibilidad de registrar pesos iniciales y finales de cada unidad experimental, facilitando una organización estructurada de la información.
+En particular, se registró la identificación de cada caja, su posición dentro del montaje experimental, la asignación correspondiente dentro del esquema de tratamiento y metadatos asociados al experimento, tales como el imán utilizado, el polo enfrentado a las semillas y el volumen de agua del régimen hídrico. Asimismo, se incorporó la posibilidad de registrar pesos iniciales y finales de cada unidad experimental, facilitando una organización estructurada de la información.
 
 \paragraph{Variables controladas con registro parcial.}
 
-Dos condiciones ambientales merecen una precisión, porque su grado de control y su grado de \emph{registro} no coinciden. La germinación se realizó en una cámara termostatizada a 25~\textdegree C mediante control PID, de modo que la temperatura estuvo efectivamente regulada en todos los experimentos; sin embargo, el registro de su evolución temporal se conservó únicamente en los dos primeros ensayos. El control, por lo tanto, está establecido por el dispositivo, pero la verificación documentada cubre solo una parte de las fechas. El volumen de agua, por su parte, quedó fijado por el protocolo de cada campaña y fue incorporado con posterioridad a los metadatos de los experimentos, al advertirse que no constituía un campo registrado pese a ser la variable de mayor influencia sobre la respuesta (Sección~\ref{subsec:regimen_hidrico}).
+Dos condiciones ambientales merecen una precisión, porque su grado de control y su grado de \emph{registro} no coinciden. La germinación se realizó en una cámara termostatizada a 25~\textdegree C mediante control PID, de modo que la temperatura estuvo efectivamente regulada en todos los experimentos; sin embargo, el registro de su evolución temporal se conservó únicamente en los dos primeros ensayos. El control, por lo tanto, está establecido por el dispositivo, pero la verificación documentada cubre solo una parte de las fechas. El volumen de agua, por su parte, quedó fijado por el protocolo de cada experimento y fue incorporado con posterioridad a los metadatos de los experimentos, al advertirse que no constituía un campo registrado pese a ser la variable de mayor influencia sobre la respuesta (Sección~\ref{subsec:regimen_hidrico}).
 
 La incorporación de ambos registros al protocolo de adquisición ---no solo al control--- es una recomendación que este trabajo deja planteada para ensayos posteriores.
 
@@ -615,7 +615,7 @@ Por cada fotografía, el programa guarda además una imagen de control con lo qu
 \begin{figure}[tbp]
     \centering
     \includegraphics[width=0.8\linewidth]{secciones/images/radiculas_deteccion.jpg}
-    \caption[Detección automática de semillas y radículas]{\textbf{Detección automática de semillas y radículas.} Imagen de control generada por el programa para una muestra del experimento del 11/09. En azul, las semillas detectadas; en verde, las radículas medidas; en amarillo, la regla de 100~mm usada como referencia de escala. Abajo, la etiqueta con el código QR que identifica la muestra. En el ángulo inferior derecho se ven dos fragmentos pequeños tomados como radículas: un ejemplo de los errores que la imagen de control permite detectar.}
+    \caption[Detección automática de semillas y radículas]{\textbf{Detección automática de semillas y radículas.} Imagen de control generada por el programa para una caja del experimento del 11/09. En azul, las semillas detectadas; en verde, las radículas medidas; en amarillo, la regla de 100~mm usada como referencia de escala. Abajo, la etiqueta con el código QR que identifica la caja. En el ángulo inferior derecho se ven dos fragmentos pequeños tomados como radículas: un ejemplo de los errores que la imagen de control permite detectar.}
     \label{fig:radiculas_deteccion}
 \end{figure}
 
@@ -627,7 +627,7 @@ La variable solo pudo analizarse en el grupo de \textbf{neodimio a 3~mL}, cuyas 
 
 Las imágenes de las tres fechas no fueron equivalentes: las del 07/09 tenían menor resolución y el algoritmo fragmentó o perdió radículas en distinta proporción según la fecha. Las medianas obtenidas fueron 2{,}5, 9{,}6 y 5{,}6~mm, una diferencia atribuible principalmente a la segmentación y reflejada en un término de bloque muy grande (\(F_{8,60} = 37{,}2\), \(p < 0{,}001\)***).
 
-Por eso la variable se analiza y se grafica \textbf{centrada por bloque}: en lugar del largo en milímetros se usa su desvío respecto del promedio del bloque al que pertenece cada muestra. Es la misma operación que hace el término \(C(\text{bloque})\) del modelo. Si se graficaran los milímetros crudos, el alto de cada caja reflejaría la distancia entre fechas y no el efecto buscado.
+Por eso la variable se analiza y se grafica \textbf{centrada por bloque}: en lugar del largo en milímetros se usa su desvío respecto del promedio del bloque al que pertenece cada unidad experimental. Es la misma operación que hace el término \(C(\text{bloque})\) del modelo. Si se graficaran los milímetros crudos, el alto de cada caja reflejaría la distancia entre fechas y no el efecto buscado.
 
 Por ello, el largo de radícula se interpreta como una variable de precisión limitada y su gráfico muestra desvíos respecto del bloque en lugar de los valores absolutos. La conversión de píxeles a milímetros sí se realizó en cada imagen mediante la regla de referencia; el centrado responde a las diferencias de segmentación entre fechas, no a una ausencia de escala métrica. La media del control, 6{,}42~mm, se conserva como referencia.
 
@@ -636,7 +636,7 @@ La homogeneización del procedimiento de captura ---junto con el registro sistem
 \subsection{Análisis estadístico}
 \label{subsec:plan_analisis}
 
-A continuación se describen los criterios del análisis final. Conviene aclarar de entrada cuándo se fijó cada cosa. Antes de comenzar los experimentos se definió qué variables se iban a medir y cómo, y se fijó el umbral de relevancia del 10\,\pct (Sección~\ref{par:umbral_relevancia}). El plan de análisis estadístico propiamente dicho, en cambio, se definió después de obtenidos los datos. Además, el estudio se amplió con tres experimentos de neodimio a 3~mL tras observar los resultados de las campañas anteriores.
+A continuación se describen los criterios del análisis final. Conviene aclarar de entrada cuándo se fijó cada cosa. Antes de comenzar los experimentos se definió qué variables se iban a medir y cómo, y se fijó el umbral de relevancia del 10\,\pct (Sección~\ref{par:umbral_relevancia}). El plan de análisis estadístico propiamente dicho, en cambio, se definió después de obtenidos los datos. Además, el estudio se amplió con tres experimentos de neodimio a 3~mL tras observar los resultados de los experimentos anteriores.
 
 La necesidad de explicitar las decisiones analíticas responde a un riesgo concreto en diseños con múltiples grupos: si la métrica de respuesta, el criterio de exclusión de valores atípicos o la estructura del contraste se eligen después de observar los datos, la tasa de error de tipo I deja de ser la nominal, ya que cada elección constituye una comparación implícita adicional. Dicho de otro modo: quien prueba varias alternativas y se queda con la que da significativa está haciendo varias pruebas aunque reporte una sola. Con un nivel de significación de 0,05, cada prueba tiene un 5\,\pct de probabilidad de dar un falso positivo; con cinco variantes independientes, la probabilidad de que al menos una lo dé asciende a \(1-0{,}95^5 \approx 23\,\pct\). La protección más completa contra esa inflación es fijar todos los criterios antes de mirar los datos. Como en este trabajo el plan de análisis se definió después, la protección proviene de otras decisiones: los mismos criterios se aplican a los tres grupos, se reportan todos los contrastes y no solo los significativos, los ocho contrastes por nivel se corrigen por multiplicidad, y las alternativas evaluadas ---como la métrica logarítmica o los análisis de sensibilidad--- se informan junto a la principal.
 
@@ -652,26 +652,26 @@ Un solo experimento de tratamiento queda afuera, el del 14/08, y por una razón 
 
 \paragraph{Unidad experimental.}
 
-Antes de cualquier cuenta hay que decidir qué cuenta como un dato. Acá el dato es la \textbf{muestra} ---el conjunto de semillas de un compartimento, con número aproximado en la etapa de cuchara y exactamente veinte en la etapa del medidor de celdas--- y nunca la semilla suelta.
+Antes de cualquier cuenta hay que decidir qué cuenta como un dato. Acá el dato es la \textbf{unidad experimental} ---el conjunto de semillas de un compartimento, con número aproximado en la etapa de cuchara y exactamente veinte en la etapa del contador de celdas--- y nunca la semilla suelta.
 
-El motivo es que las veinte semillas de una muestra no son veinte experimentos independientes: recibieron el mismo campo, la misma agua y la misma posición durante la germinación. Si una muestra estuvo en un lugar un poco más cálido, las veinte estuvieron ahí. Contarlas como veinte datos sería multiplicar por veinte una sola observación, y el resultado serían intervalos de confianza mucho más angostos de lo que corresponde, es decir, una falsa sensación de precisión. Este error tiene nombre propio en la literatura estadística: \textbf{pseudo-replicación}.
+El motivo es que las veinte semillas de una unidad experimental no son veinte experimentos independientes: recibieron el mismo campo, la misma agua y la misma posición durante la germinación. Si una unidad experimental estuvo en un lugar un poco más cálido, las veinte estuvieron ahí. Contarlas como veinte datos sería multiplicar por veinte una sola observación, y el resultado serían intervalos de confianza mucho más angostos de lo que corresponde, es decir, una falsa sensación de precisión. Este error tiene nombre propio en la literatura estadística: \textbf{pseudo-replicación}.
 
-En consecuencia, cada variable se resume primero a un número por muestra, y recién ese número entra en los modelos. Con 27 muestras por experimento y tres experimentos por grupo, cada grupo aporta 81 datos.
+En consecuencia, cada variable se resume primero a un número por unidad experimental, y recién ese número entra en los modelos. Con 27 muestras por experimento y tres experimentos por grupo, cada grupo aporta 81 datos.
 
 \paragraph{Variables de respuesta.}
 
 Se analizan tres variables, con distinta disponibilidad según el grupo de experimentos.
 
-La \textbf{variable primaria} es la \textbf{imbibición a 72~h}, definida como el aumento relativo de peso de cada muestra entre el estado seco inicial y las 72~h,
+La \textbf{variable primaria} es la \textbf{imbibición a 72~h}, definida como el aumento relativo de peso de cada unidad experimental entre el estado seco inicial y las 72~h,
 
 \begin{equation}
     \Delta = \frac{w_{\text{final}} - w_{\text{inicial}}}{w_{\text{inicial}}} ,
     \label{eq:pct_change}
 \end{equation}
 
-\noindent donde la normalización por el peso inicial compensa las diferencias de masa entre muestras. Un valor de \(\Delta = 0{,}50\) significa que la muestra ganó la mitad de su peso seco en agua.
+\noindent donde la normalización por el peso inicial compensa las diferencias de masa entre unidades experimentales. Un valor de \(\Delta = 0{,}50\) significa que la unidad experimental ganó la mitad de su peso seco en agua.
 
-Conviene fijar una convención, porque en este trabajo la palabra «porcentaje» aparece en dos sentidos distintos y confundirlos haría ilegibles las tablas. Los \textbf{valores} de \(\Delta\) se reportan como fracción, de modo que una imbibición típica es del orden de 0{,}40 a 0{,}55. Los \textbf{efectos del tratamiento}, en cambio, se reportan en porcentaje \emph{relativo a la media del control} de su propio grupo: un efecto de \(+1{,}43\,\pct\) quiere decir que las muestras expuestas superaron a su control en un 1{,}43\,\pct del valor de este, no que la imbibición haya aumentado en 1{,}43 unidades.
+Conviene fijar una convención, porque en este trabajo la palabra «porcentaje» aparece en dos sentidos distintos y confundirlos haría ilegibles las tablas. Los \textbf{valores} de \(\Delta\) se reportan como fracción, de modo que una imbibición típica es del orden de 0{,}40 a 0{,}55. Los \textbf{efectos del tratamiento}, en cambio, se reportan en porcentaje \emph{relativo a la media del control} de su propio grupo: un efecto de \(+1{,}43\,\pct\) quiere decir que las unidades experimentales expuestas superaron a su control en un 1{,}43\,\pct del valor de este, no que la imbibición haya aumentado en 1{,}43 unidades.
 
 Conviene precisar qué mide esta variable y qué no. A las 72~h el peso registrado combina el agua físicamente absorbida por el grano con la que incorpora la plántula al iniciar su crecimiento, de modo que la magnitud es una \textbf{medida de absorción de agua} y no de biomasa producida. La determinación de biomasa requeriría peso seco final, lo que implica secado en estufa y, por lo tanto, la destrucción de la muestra. Por esta razón la variable se denomina imbibición a lo largo de todo el trabajo, y no crecimiento ni biomasa.
 
@@ -680,8 +680,8 @@ La elección de esta variable tiene, además, respaldo en la literatura. La rela
 Las dos variables restantes son \textbf{secundarias}:
 
 \begin{itemize}
-    \item \textbf{Germinación}: número de semillas germinadas sobre las veinte de la muestra, expresado como proporción. Solo está disponible en el grupo de neodimio a 3~mL: en los experimentos anteriores el conteo no se registró (Sección~\ref{subsec:regimen_hidrico}). No se trata de un dato pendiente de procesamiento, sino de una medición que no se realizó. Su denominador es exactamente veinte porque esas tres fechas son las que emplearon el medidor de celdas; extenderla a los experimentos cargados con cuchara requeriría conocer el número efectivo de semillas de cada muestra, que no se registró.
-    \item \textbf{Largo de radícula}: mediana del largo de las radículas de cada muestra, obtenida por análisis de imagen. Solo está disponible en el grupo de neodimio a 3~mL, por las razones detalladas más adelante en esta misma sección.
+    \item \textbf{Germinación}: número de semillas germinadas sobre las veinte de la unidad experimental, expresado como proporción. Solo está disponible en el grupo de neodimio a 3~mL: en los experimentos anteriores el conteo no se registró (Sección~\ref{subsec:regimen_hidrico}). No se trata de un dato pendiente de procesamiento, sino de una medición que no se realizó. Su denominador es exactamente veinte porque esas tres fechas son las que emplearon el contador de celdas; extenderla a los experimentos cargados con cuchara requeriría conocer el número efectivo de semillas de cada unidad experimental, que no se registró.
+    \item \textbf{Largo de radícula}: mediana del largo de las radículas de cada unidad experimental, obtenida por análisis de imagen. Solo está disponible en el grupo de neodimio a 3~mL, por las razones detalladas más adelante en esta misma sección.
 \end{itemize}
 
 La asimetría en la disponibilidad de variables entre grupos es una limitación del trabajo y no un criterio de selección: ningún grupo quedó fuera del análisis por el resultado que arrojó, y las variables que faltan son las que no se midieron.
@@ -755,11 +755,11 @@ La forma de descartarla es provocar a propósito un cambio que uno \emph{sabe} q
 
 La modificación elegida fue la \textbf{cantidad de agua suministrada}, por tres motivos: su efecto sobre la imbibición es grande y de signo conocido, es trivial de dosificar con precisión, y opera sobre exactamente la misma variable de respuesta que los experimentos de tratamiento, de modo que lo que se valida es el instrumento efectivamente empleado y no un sustituto.
 
-Se realizaron tres experimentos independientes, los días 18/05/2026, 22/05/2026 y 03/06/2026, con tres niveles de agua: \textbf{2, 5 y 6~mL} por muestra. El protocolo fue en todo lo demás idéntico al de los experimentos de tratamiento, con la salvedad de que no se aplicó campo magnético y de que ninguna muestra ingresó en la torre de exposición. El conjunto reúne \(n = 38\) muestras. Al igual que en el resto del trabajo, el modelo incluye la fecha como bloque.
+Se realizaron tres experimentos independientes, los días 18/05/2026, 22/05/2026 y 03/06/2026, con tres niveles de agua: \textbf{2, 5 y 6~mL} por unidad experimental. El protocolo fue en todo lo demás idéntico al de los experimentos de tratamiento, con la salvedad de que no se aplicó campo magnético y de que ninguna unidad experimental ingresó en la torre de exposición. El conjunto reúne \(n = 38\) muestras. Al igual que en el resto del trabajo, el modelo incluye la fecha como bloque.
 
 \paragraph{Exclusión declarada.}
 
-Se excluyó una muestra, la \texttt{20260522\_A9}, en la que el peso inicial y el final coinciden exactamente. Una ganancia de masa nula a las 72~h no es un valor extremo sino un fallo de registro o de hidratación, y la exclusión responde a ese criterio y no a la magnitud del valor. La muestra se conserva en los archivos de datos con el peso final vacío, de modo que la exclusión opere de igual manera en cualquier análisis posterior, y queda documentada en la bitácora del proyecto.
+Se excluyó una unidad experimental, la \texttt{20260522\_A9}, en la que el peso inicial y el final coinciden exactamente. Una ganancia de masa nula a las 72~h no es un valor extremo sino un fallo de registro o de hidratación, y la exclusión responde a ese criterio y no a la magnitud del valor. La unidad experimental se conserva en los archivos de datos con el peso final vacío, de modo que la exclusión opere de igual manera en cualquier análisis posterior, y queda documentada en la bitácora del proyecto.
 
 \section{Experimentos control negativo}
 \label{subsec:ctrl_negativo}

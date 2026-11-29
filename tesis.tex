@@ -19,6 +19,7 @@
 %  en Computer Modern y no combinaba con el texto.
 % ------------------------------------------------------------
 \usepackage{amsmath}
+\usepackage{xspace}
 \ifPDFTeX
   \usepackage[T1]{fontenc}
   \usepackage[utf8]{inputenc}
@@ -386,7 +387,7 @@
 % la glue previa; dentro de \( \) eso choca con el \, matemático y aborta
 % con «Incompatible glue units». Envolverlo en \text lo evalúa en modo
 % texto, donde el shorthand funciona. Sirve igual en texto corrido.
-\newcommand{\pct}{\text{\%}}
+\newcommand{\pct}{\text{\%}\xspace}
 % Marcador visible para lo que queda por completar.
 % Descomentá \pendientesoff en la versión final para ocultarlos.
 \newcommand{\pendiente}[1]{\textcolor{red}{\textbf{[COMPLETAR: #1]}}}
