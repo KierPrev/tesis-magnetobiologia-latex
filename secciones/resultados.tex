@@ -36,7 +36,7 @@ Agua (mL) & \(n\) & Imbibición \\
 \end{threeparttable}
 \end{table}
 
-El efecto del volumen de agua resultó altamente significativo (\(F_{2,33} = 21{,}71\), \(p < 0{,}001\)***), con un efecto de fecha también significativo (\(F_{2,33} = 8{,}34\), \(p = 0{,}0012\)**) que el modelo absorbe como bloque. Ajustando el volumen como variable continua, la pendiente resultó de \textbf{\(+0{,}0639\) de imbibición por cada mililitro} suministrado, con un intervalo de confianza del 95\,\pct de \([+0{,}0435;\ +0{,}0843]\) y \(p = 2{,}9 \times 10^{-7}\)***. El modelo explica una fracción sustancial de la variabilidad observada (\(R^2\) ajustado \(= 0{,}593\)).
+El efecto del volumen de agua resultó altamente significativo (\(p < 0{,}001\)***), con un efecto de fecha también significativo (\(p = 0{,}0012\)**) que el modelo absorbe como bloque. Ajustando el volumen como variable continua, la pendiente resultó de \textbf{\(+0{,}0639\) de imbibición por cada mililitro} suministrado, con un intervalo de confianza del 95\,\pct de \([+0{,}0435;\ +0{,}0843]\) y \(p = 2{,}9 \times 10^{-7}\)***. El modelo explica una fracción sustancial de la variabilidad observada (\(R^2\) ajustado \(= 0{,}593\)).
 
 Los contrastes entre niveles, mediante la prueba de Welch con corrección de Holm \cite{welch_1947,holm_1979}, se presentan en la Tabla~\ref{tab:ctrl_pos_contrastes}.
 
@@ -69,7 +69,7 @@ La Figura~\ref{fig:ctrl_positivo} muestra la relación completa.
 \begin{figure}[tbp]
     \centering
     \includegraphics[width=0.85\linewidth]{datos/software_data/analysis/control_positivo_combinado/fig_control_positivo.pdf}
-    \caption[Imbibición frente al volumen de agua suministrado]{\textbf{Imbibición frente al volumen de agua suministrado.} Cada punto corresponde a una unidad experimental, con el color indicando la fecha del experimento. La recta ajustada corresponde al modelo con la fecha como bloque.}
+    \caption[Imbibición frente al volumen de agua suministrado]{\textbf{Imbibición frente al volumen de agua suministrado.} Cada punto corresponde a una unidad experimental, con el color indicando la fecha del experimento.}
     \label{fig:ctrl_positivo}
 \end{figure}
 
@@ -103,7 +103,7 @@ Se comparó entonces el peso seco inicial entre pisos, y no hay diferencia (\(p 
 
 \subsection{Efecto del piso (A, B, C)}
 
-La Figura~\ref{fig:ctrl_pct_change_floor} muestra la imbibición promedio de cada piso. La Tabla~\ref{tab:ctrl_floor} presenta las medias y desvíos estándar.
+La disposición de los pisos y las posiciones se esquematiza en la Figura~\ref{fig:esquema_cajas}. La Figura~\ref{fig:ctrl_pct_change_floor} muestra la imbibición promedio de cada piso. La Tabla~\ref{tab:ctrl_floor} presenta las medias y desvíos estándar.
 
 \begin{table}[tbp]
 \small
@@ -122,7 +122,7 @@ C & 0,409 \(\pm\) 0,053 \\
 \end{tabular}
 \end{table}
 
-Se observaron diferencias significativas entre pisos (\(F_{2,76} = 3{,}97\), \(p = 0{,}023\)*), con un gradiente descendente de A hacia C en la imbibición promedio.
+Se observaron diferencias significativas entre pisos (\(p = 0{,}023\)*), con un gradiente descendente de A hacia C en la imbibición promedio (0,446 en A frente a 0,409 en C, una diferencia de 0,037).
 
 \paragraph{Análisis post-hoc.} Los pisos se compararon de a pares mediante Tukey HSD \cite{tukey_1949}. Como la dispersión no fue homogénea, se agregó Games-Howell \cite{games_howell_1976}, que no requiere ese supuesto (Tabla~\ref{tab:ctrl_floor_posthoc}).
 
@@ -178,7 +178,7 @@ Derecha   & 0,437 \(\pm\) 0,046 \\
 \end{tabular}
 \end{table}
 
-No se detectaron diferencias significativas entre izquierda, centro y derecha (\(F_{2,76} = 1{,}13\), \(p = 0{,}327\)).
+No se detectaron diferencias significativas entre izquierda, centro y derecha (\(p = 0{,}327\)).
 
 \begin{figure}[tbp]
     \centering
@@ -208,7 +208,7 @@ Atrás  & 0,432 \(\pm\) 0,039 \\
 \end{tabular}
 \end{table}
 
-No se detectaron diferencias significativas entre frente, medio y atrás (\(F_{2,76} = 0{,}90\), \(p = 0{,}410\)).
+No se detectaron diferencias significativas entre frente, medio y atrás (\(p = 0{,}410\)).
 
 \begin{figure}[tbp]
     \centering
@@ -219,7 +219,7 @@ No se detectaron diferencias significativas entre frente, medio y atrás (\(F_{2
 
 \subsection{Comparación entre todas las celdas (A1--C9)}
 
-El análisis a escala de celda individual reveló diferencias significativas entre posiciones (\(F_{26,52} = 6{,}27\), \(p = 1{,}1 \times 10^{-8}\)***).
+El análisis a escala de celda individual reveló diferencias significativas entre posiciones (\(p = 1{,}1 \times 10^{-8}\)***).
 
 La Figura~\ref{fig:ctrl_pct_change_heatmap} presenta un mapa de calor con la imbibición promedio de cada celda, permitiendo visualizar simultáneamente el patrón por piso y las diferencias finas entre celdas individuales.
 
@@ -310,17 +310,15 @@ Nivel & \(B\) (mT) & \(\Delta\) (\%) & \(B\) (mT) & 5~mL: \(\Delta\) (\%) & 3~mL
 \end{threeparttable}
 \end{table}
 
-Vale la pena mirar esa tabla con atención, porque dice más que los valores \(p\).
+Vale la pena mirar esa tabla con atención, porque muestra el tamaño y el signo de las diferencias, que los valores \(p\) no informan.
 
-Lo primero es que las diferencias son chicas: ninguna pasa del 4{,}4\%, cuando el umbral de relevancia es el 10\%. Pero lo segundo es más importante: \textbf{no son consistentes entre grupos}. En cerámica son casi todas positivas, en neodimio a 5~mL casi todas negativas, y en neodimio a 3~mL positivas otra vez. Ningún nivel de campo se destaca en los tres.
+Las diferencias son chicas: ninguna pasa del 4{,}4\%, cuando el umbral de relevancia es el 10\%. Pero lo segundo es más importante: \textbf{no son consistentes entre grupos}. Con el imán de cerámica son casi todas positivas, con el de neodimio a 5~mL casi todas negativas, y en neodimio a 3~mL positivas otra vez. Ningún nivel de campo se destaca en los tres.
 
-Lo tercero es que no se ordenan por intensidad. El nivel 1, que recibe el campo más fuerte de cada montaje, no se diferencia del nivel 8, que recibe el más débil. Si el campo tuviera un efecto, lo esperable sería alguna relación entre la dosis y la respuesta; acá no hay ninguna.
-
-Los tres rasgos juntos ---diferencias chicas, signos que cambian de grupo a grupo y ningún orden por dosis--- son exactamente lo que se ve cuando lo único que hay es fluctuación al azar alrededor de cero.
+Por otro lado, no se ordenan por intensidad. El nivel 1, que recibe el campo más fuerte de cada montaje, no se diferencia del nivel 8, que recibe el más débil.
 
 \subsection{Cerámica N en saturación de agua}
 
-La media de imbibición del control resultó de 0,4878. La prueba global del tratamiento no detectó efecto (\(F_{8,64} = 0{,}686\), \(p = 0{,}70\)), mientras que el término de bloque resultó altamente significativo (\(F_{8,64} = 18{,}36\), \(p < 0{,}001\)***), lo que confirma la necesidad del bloqueo.
+La media de imbibición del control resultó de 0,4878. La prueba global del tratamiento no detectó efecto (\(p = 0{,}70\)), mientras que el término de bloque resultó altamente significativo (\(p < 0{,}001\)***), lo que confirma la necesidad del bloqueo.
 
 El contraste primario arrojó una diferencia de \textbf{\(+1{,}43\,\pct\)} entre las unidades experimentales expuestas y el control, con un intervalo de confianza del 95\,\pct de \([-4{,}32\,\pct;\ +7{,}18\,\pct]\) y \(p = 0{,}62\). El contraste de tendencia dosis-respuesta frente al logaritmo de la intensidad tampoco resultó significativo (\(p = 0{,}18\)).
 
@@ -341,7 +339,7 @@ Para ver si eso cambia algo, el análisis se repitió de cuatro formas, incluyen
 
 La imbibición media del control fue de 0,4872. Vale detenerse un segundo acá: el grupo de cerámica dio 0,4878, con otro imán y meses antes. Dos experimentos distintos con el mismo volumen de agua dieron prácticamente la misma línea de base, lo que habla bien de la reproducibilidad del montaje.
 
-La prueba global del tratamiento no detectó efecto (\(F_{8,64} = 0{,}424\), \(p = 0{,}90\)). Y en este grupo el término de bloque tampoco es significativo (\(F_{8,64} = 1{,}080\), \(p = 0{,}39\)): es el experimento más parecido entre fechas de todo el trabajo.
+La prueba global del tratamiento no detectó efecto (\(p = 0{,}90\)). Y en este grupo el término de bloque tampoco es significativo (\(p = 0{,}39\)): es el experimento más parecido entre fechas de todo el trabajo.
 
 La comparación principal dio \textbf{\(-1{,}46\,\pct\)}, con un intervalo del 95\,\pct que va de \(-6{,}28\,\pct\) a \(+3{,}36\,\pct\) y \(p = 0{,}55\). El signo es importante: es \emph{opuesto} al del grupo de cerámica. Si hubiera un efecto real pequeño, cabría esperar que apuntara siempre en la misma dirección. Que cambie de signo entre grupos es lo que se espera de la fluctuación al azar. La tendencia frente a la dosis tampoco es significativa (\(p = 0{,}74\)). La Figura~\ref{fig:forest_neodimio_5ml} presenta los contrastes por nivel junto con la banda de equivalencia.
 
@@ -356,7 +354,7 @@ Los supuestos presentan solamente una desviación leve de la normalidad y los bl
 
 \subsection{Neodimio N en estrés hídrico}
 
-La media de imbibición del control resultó de 0,3758, sensiblemente menor que en los dos grupos anteriores, como corresponde al régimen de 3~mL. La prueba global del tratamiento no detectó efecto (\(F_{8,64} = 0{,}551\), \(p = 0{,}81\)) y el término de bloque resultó despreciable (\(F_{8,64} = 0{,}293\), \(p = 0{,}97\)).
+La media de imbibición del control resultó de 0,3758, sensiblemente menor que en los dos grupos anteriores, como corresponde al régimen de 3~mL. La prueba global del tratamiento no detectó efecto (\(p = 0{,}81\)) y el término de bloque resultó despreciable (\(p = 0{,}97\)).
 
 La comparación principal dio \textbf{\(+1{,}59\,\pct\)}, con un intervalo del 95\,\pct de \(-0{,}80\,\pct\) a \(+3{,}98\,\pct\) y \(p = 0{,}19\). Es el intervalo más angosto de los tres grupos, en concordancia con la menor variabilidad del peso inicial observada en estos experimentos. La tendencia frente a la dosis no es significativa (\(p = 0{,}29\)). La Figura~\ref{fig:forest_neodimio_3ml} presenta los contrastes de imbibición y de germinación por nivel.
 
@@ -400,7 +398,7 @@ Al considerar juntos los ocho niveles expuestos, los datos son compatibles únic
 
 El conteo de germinación está disponible únicamente en el grupo de neodimio en estrés hídrico, por las razones detalladas en la Sección~\ref{subsec:plan_analisis}. Las 81 muestras aportan la proporción de semillas germinadas sobre las veinte de cada unidad experimental.
 
-Las unidades experimentales control germinaron en promedio 14,22 semillas de 20, es decir un 71,1\,\pct, frente a un 77,4\,\pct en las unidades experimentales expuestas. El contraste primario arrojó una diferencia de \textbf{\(+6{,}2\) puntos porcentuales}, con un intervalo de confianza del 95\,\pct de \([-2{,}0;\ +14{,}5]\) y \(p = 0{,}14\). No se detectó tendencia dosis-respuesta (\(p = 0{,}23\)); una verificación por remuestreo produjo la misma conclusión.
+Las unidades experimentales control germinaron en promedio 14,22 semillas de 20, es decir un 71,1\,\pct, frente a un 77,4\,\pct en las unidades experimentales expuestas. El contraste primario arrojó una diferencia de \textbf{\(+6{,}2\) puntos porcentuales} (calculada sin redondear; con las medias redondeadas de arriba daría 6,3), con un intervalo de confianza del 95\,\pct de \([-2{,}0;\ +14{,}5]\) y \(p = 0{,}14\). No se detectó tendencia dosis-respuesta (\(p = 0{,}23\)).
 
 La Tabla~\ref{tab:germinacion_niveles} presenta la germinación de cada nivel.
 
@@ -449,42 +447,38 @@ Dos observaciones sobre esta tabla. La primera es que el nivel 1, que recibe el 
 
 El largo de radícula está disponible únicamente en el grupo de neodimio en estrés hídrico, con 77 muestras de las 81 del grupo. Las cuatro restantes no cuentan con radículas medidas, de modo que los bloques no están completos para esta variable.
 
-La media del control resultó de \textbf{6,42~mm}. La prueba global del tratamiento no alcanzó significancia (\(F_{8,60} = 1{,}923\), \(p = 0{,}073\)), mientras que el término de bloque resultó muy grande (\(F_{8,60} = 37{,}16\), \(p < 0{,}001\)***), reflejo de la segmentación no comparable entre fechas descrita en la Sección~\ref{par:segmentacion_fechas}.
+La media del control resultó de \textbf{6,42~mm}. La prueba global del tratamiento no alcanzó significancia (\(p = 0{,}073\)), mientras que el término de bloque resultó muy grande (\(p < 0{,}001\)***), reflejo de la segmentación no comparable entre fechas descrita en la Sección~\ref{par:segmentacion_fechas}.
 
 El contraste primario arrojó una diferencia de \textbf{\(+0{,}60\)~mm}, equivalente a un \(+9{,}3\,\pct\), con un intervalo de confianza del 95\,\pct de \([-9{,}2\,\pct;\ +27{,}8\,\pct]\) y \(p = 0{,}32\). No se detectó tendencia dosis-respuesta (\(p = 0{,}70\)).
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth]{datos/software_data/analysis/confirmatorio_neodimio_n_3ml/fig_radicula_boxplot.pdf}
-    \caption[Largo de radícula por nivel de tratamiento]{\textbf{Largo de radícula por nivel de tratamiento, neodimio N en estrés hídrico.} Las mediciones originales se convirtieron a milímetros mediante la regla incluida en cada imagen. El eje vertical representa el desvío respecto del promedio del bloque, que es la escala en que opera el modelo y permite controlar las diferencias de segmentación entre fechas. La media absoluta del control, de 6,42~mm, se indica como referencia.}
+    \caption[Largo de radícula por nivel de tratamiento]{\textbf{Largo de radícula por nivel de tratamiento, neodimio N en estrés hídrico.} Las mediciones originales se convirtieron a milímetros mediante la regla incluida en cada imagen. El eje vertical representa el desvío respecto del promedio, que es la escala en que opera el modelo y permite controlar las diferencias de segmentación entre fechas. La media absoluta del control, de 6,42~mm, se indica como referencia.}
     \label{fig:radicula_boxplot}
 \end{figure}
 
 \begin{alcancelimitacion}
 \tituloalcance
-El intervalo de confianza, que se extiende desde \(-9{,}2\,\pct\) hasta \(+27{,}8\,\pct\), muestra que esta variable tiene poca precisión: no permite descartar cambios moderados. La limitación proviene principalmente del procesamiento desigual de las fotografías entre fechas. Las verificaciones con otras formas de resumir las radículas produjeron la misma conclusión.
+El intervalo de confianza, que se extiende desde \(-9{,}2\,\pct\) hasta \(+27{,}8\,\pct\), muestra que esta variable tiene poca precisión: no permite descartar cambios moderados. La limitación proviene principalmente del procesamiento desigual de las fotografías entre fechas.
 \end{alcancelimitacion}
 
-\paragraph{El nivel 3: una observación que no constituye un hallazgo.}
+\paragraph{El nivel 3 (77~mT).}
 
-En esta variable, el nivel 3 (77~mT) presenta la mayor diferencia respecto del control, de \(+1{,}96\)~mm o \(+30{,}6\,\pct\), con un valor \(p\) sin corregir de 0,012. Tras la corrección de Holm por los ocho contrastes, ese valor pasa a \textbf{0,093} y no alcanza significancia.
+En esta variable, el nivel 3 (77~mT) presenta la mayor diferencia respecto del control: las radículas fueron \(1{,}96\)~mm más largas, un \(+30{,}6\,\pct\) (\(p = 0{,}012\) sin corregir). Como se hicieron ocho contrastes contra el control (Sección~\ref{subsec:plan_analisis}), la corrección de Holm lleva ese valor a \textbf{0,093}, por encima del umbral de significación. La diferencia es grande, pero el diseño no tuvo potencia para confirmarla.
 
-La interpretación debe considerar que se realizaron ocho contrastes contra el control, como se explicó en la Sección~\ref{subsec:plan_analisis}. El valor \(p\) sin corregir no controla la probabilidad de obtener al menos un falso positivo en ese conjunto. Tras aplicar la corrección de Holm, el contraste del nivel 3 no alcanza el nivel de significación adoptado. Por tanto, no aporta evidencia estadística suficiente para afirmar una diferencia respecto del control; esto tampoco demuestra que la diferencia observada se deba al azar.
-
-La ausencia de una diferencia significativa en el nivel 1 (263~mT) no descarta una posible respuesta en el nivel 3 (77~mT): una relación dosis-respuesta podría ser no monotónica. El contraste de tendencia utilizado tampoco detectó una asociación con el logaritmo de la intensidad (\(p = 0{,}70\)), pero esa prueba no evalúa todas las formas posibles de respuesta. En este análisis, la evidencia del nivel 3 es insuficiente tras la corrección de Holm; no se atribuye esa conclusión a la ausencia de una respuesta mayor a intensidades más altas.
-
-La diferencia estimada en el nivel 3 se reporta como un resultado exploratorio que no alcanza significación tras la corrección por comparaciones múltiples. Podría motivar una nueva hipótesis, cuya evaluación requeriría un experimento independiente con esa dosis y su contraste frente al control definidos de antemano. Ese estudio permitiría evaluar la observación sin reutilizar los mismos datos que la sugirieron.
+El nivel 1 (263~mT) no muestra una diferencia comparable. Eso no descarta la observación: el marco teórico admite respuestas no monotónicas (Sección~\ref{sec:consecuencias_rpm}), y el contraste de tendencia (\(p = 0{,}70\)) solo evalúa una relación con el logaritmo de la intensidad. Confirmarla requiere un experimento dedicado a esa dosis, con el contraste frente al control definido de antemano y sin reutilizar los datos que la sugirieron.
 
 \section{Límite de la comparación entre regímenes hídricos}
 \label{sec:res_interaccion}
 
-El régimen de estrés hídrico se incorporó para explorar si la respuesta al campo magnético difería cuando la disponibilidad de agua era menor (Sección~\ref{subsec:regimen_hidrico}). Los dos grupos de neodimio comparten el imán, el polo, la torre, la duración de exposición y la tabla de intensidades de campo. Cada experimento se compara con su propio control, por lo que haber realizado los experimentos en días distintos no invalida sus resultados. Sin embargo, el volumen de agua no se varió dentro de una misma serie experimental y el régimen de 3~mL se incorporó después de observar los primeros resultados. Por eso, la comparación entre experimentos no permite aislar causalmente el papel del régimen hídrico.
+El régimen de estrés hídrico se incorporó para explorar si la respuesta al campo magnético difería cuando la disponibilidad de agua era menor (Sección~\ref{subsec:regimen_hidrico}). Los dos grupos de neodimio comparten el imán, el polo, la torre, la duración de exposición y la tabla de intensidades de campo. Cada experimento se compara con su propio control, por lo que haber realizado los experimentos en días distintos no invalida sus resultados. Sin embargo, el volumen de agua no se varió dentro de una misma serie experimental y el régimen de 3~mL se incorporó después de observar los primeros resultados.
 
 Los efectos promedio respecto del control fueron pequeños en ambos grupos, pero no corresponde interpretar su diferencia como causada por el agua. Para evaluar específicamente si el régimen hídrico modifica la respuesta al campo sería necesario comparar ambos volúmenes dentro de un mismo diseño y mantener constante el procedimiento de carga de semillas.
 
 \paragraph{Sobre la comparación entre imanes.}
 
-Hay una comparación que este trabajo \textbf{no} puede hacer: cerámica contra neodimio a igual dosis de campo. El motivo es que los dos imanes no cubren el mismo rango. El imán de cerámica va de 11 a 82~mT y el imán de neodimio de 12 a 263~mT, así que solo se superponen en la parte baja, y encima el grupo de cerámica arrastra los problemas de supuestos ya señalados.
+Hay una comparación que este trabajo \textbf{no} puede hacer: cerámica contra neodimio a igual dosis de campo. El motivo es que los dos imanes no cubren el mismo rango. El imán de cerámica va de 11 a 82~mT y el imán de neodimio de 11,8 a 263~mT, así que solo se superponen en la parte baja.
 
 Lo que sí puede decirse es más modesto y no deja de ser útil: los dos materiales dieron resultados equivalentes dentro del umbral en el mismo régimen de agua, y sus líneas de base coincidieron casi exactamente (0,4878 y 0,4872) pese a estar separadas por meses. Eso no habla del efecto del imán, habla de que el montaje es reproducible.
 
@@ -495,6 +489,6 @@ Los resultados pueden resumirse en cuatro enunciados.
 \begin{enumerate}
     \item \textbf{El método detecta lo que debe detectar.} El control positivo establece un efecto del agua sobre la imbibición grande, monótono y reproducible (\(+0{,}0639\) por mL, \(p = 2{,}9 \times 10^{-7}\)).
     \item \textbf{El montaje posee una variabilidad espacial propia}, caracterizada en los controles negativos, que la asignación aleatoria de posiciones impide confundir con el efecto del tratamiento.
-    \item \textbf{No se detectó efecto del campo magnético estático} sobre la imbibición en ninguno de los tres grupos de tratamiento, ni sobre la germinación o el largo de radícula, medidos solo en el grupo de neodimio con estrés hídrico. Para la variable primaria, el contraste promedio de los ocho niveles expuestos frente al control resultó equivalente dentro del margen de \(\pm 10\,\pct\) en los tres grupos. Esta equivalencia no se extiende a cada intensidad por separado.
+    \item \textbf{El campo magnético estático no modificó la imbibición}: en los tres grupos, el contraste promedio de los ocho niveles expuestos frente al control quedó dentro del margen de \(\pm 10\,\pct\). Esta equivalencia vale para el efecto promedio, no para cada intensidad por separado. En la germinación y el largo de radícula, medidos solo en el grupo de neodimio con estrés hídrico, aparecieron diferencias significativas sin corregir a 22 y 77~mT que no superan la corrección de Holm: el diseño no tuvo potencia para confirmarlas.
     \item \textbf{No puede aislarse el papel del régimen hídrico}: el cambio de agua coincidió con otras modificaciones del protocolo, por lo que los experimentos de 5 y 3~mL no constituyen una comparación controlada de ese factor.
 \end{enumerate}
